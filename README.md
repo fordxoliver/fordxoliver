@@ -38,7 +38,7 @@ Financial systems, AI agents, or how to get things done without writing a single
 
 ## 📰 Workday Financial Management — What's New
 
-*Last updated: December 5, 2026*
+*Last updated: December 6, 2026*
 
 - 📊 **Q3 FY2027 Results Beat Estimates** — Reported after market close Nov. 24, Workday posted $2.705B total revenue (+11.2% YoY) and $2.532B subscription revenue (+12.8%), topping its own $2.515B guidance; non-GAAP EPS hit $2.82 (vs. $2.32 a year ago) on a 31.4% non-GAAP operating margin, with 12-month subscription backlog up 12.3% to $9.216B — a strong read on Financial Management and agent-adoption momentum.
 - 🔐 **C1.ai Acquisition Completed** — Workday closed its purchase of agentic identity platform C1.ai on Nov. 23, extending its Agent System of Record so Financial Management customers can govern exactly what finance agents (and people) can access, with scoped, time-limited permissions and a full audit trail — positioning Workday as the identity-governance layer for people, money, and agents.
