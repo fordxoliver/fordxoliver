@@ -38,9 +38,9 @@ Financial systems, AI agents, or how to get things done without writing a single
 
 ## 📰 Workday Financial Management — What's New
 
-*Last updated: December 7, 2026*
+*Last updated: December 8, 2026*
 
-- 📊 **Q3 FY2027 Beat Estimates, But Guidance Spooked the Stock** — Workday's Nov. 24 report posted $2.705B revenue (+11.2% YoY) and $2.82 non-GAAP EPS, both ahead of estimates, with AI ARR topping $750M (+130% YoY) — yet shares fell roughly 10% on cautious Q4 subscription guidance (~$2.6B, 10% growth) and margin pressure from cloud/AI spend, even as Jefferies and others called the pullback overdone.
+- 🧾 **Financial Audit Agent Reaches General Availability** — Workday announced GA for its Financial Audit Agent, which runs inside Accounting Agent to auto-assemble audit evidence packages from Workday's unified data model; customers already using it have cut assembly time by 75%, with early adopters projected to save 450+ hours a year, and transaction-level test coverage up to 100% is coming next.
 - 🔐 **C1.ai Acquisition Completed** — Workday closed its purchase of agentic identity platform C1.ai on Nov. 23, extending its Agent System of Record so Financial Management customers can govern exactly what finance agents (and people) can access, with scoped, time-limited permissions and a full audit trail.
 - 🚀 **Workday GO for Financials Launched at Rising EMEA** — Unveiled Nov. 18 in Barcelona, this packaged, transparently priced edition for growing companies (sub-3,500 employees) bundles GA Accounting and Deployment Agents plus industry add-ons for financial services, professional/business services, and tech & media; live now in the U.S., U.K., Ireland, and Canada.
 - 🌍 **Native Payroll Expanding to Seven New Markets** — Workday is rolling Payroll out to Hong Kong, Malaysia, Mexico, the Netherlands, New Zealand, Singapore, and Spain; Singapore is live for early adopters now (full availability January 2027) after Workday says AI helped build it roughly 10x faster than prior country launches, with Payroll Agent autopilot features for early adopters planned in early 2027.
