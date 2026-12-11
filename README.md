@@ -38,7 +38,7 @@ Financial systems, AI agents, or how to get things done without writing a single
 
 ## 📰 Workday Financial Management — What's New
 
-*Last updated: December 10, 2026*
+*Last updated: December 11, 2026*
 
 - 🚀 **Workday GO for Financials Launched at Rising EMEA** — Unveiled Nov. 18 in Barcelona, this packaged, transparently priced edition for growing companies (sub-3,500 employees) bundles GA Accounting and Deployment Agents plus industry add-ons for financial services, professional/business services, and tech & media; live now in the U.S., U.K., Ireland, and Canada.
 - 🔐 **C1.ai Acquisition Completed** — Workday closed its purchase of agentic identity platform C1.ai on Nov. 23, extending its Agent System of Record so Financial Management customers can govern exactly what finance agents (and people) can access, with scoped, time-limited permissions and a full audit trail.
